@@ -1,0 +1,16 @@
+# CMake build directories and generated files
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+
+# Local test outputs
+*.bmp~
